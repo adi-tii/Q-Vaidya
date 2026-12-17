@@ -1,4 +1,4 @@
-# Q-Vaidya# Q-VAIDYA
+# Q-VAIDYA
 ### Memory-Efficient Optimization of LLaMA-4 Scout for Clinical Decision Support
 
 **Domain:** Generative AI · Large Language Models · Model Optimization · Multimodal AI · Healthcare AI
